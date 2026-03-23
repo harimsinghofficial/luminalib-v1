@@ -1,0 +1,41 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# Validation & settings
+pydantic==2.10.3
+pydantic-settings==2.7.0
+python-multipart==0.0.19
+
+# Async file I/O
+aiofiles==24.1.0
+
+# HTTP client (for LLM calls)
+httpx==0.28.1
+
+# Email validation
+email-validator==2.2.0
+
+# ML / Recommendation engine
+scikit-learn==1.6.0
+numpy==2.2.0
+
+# S3 (optional)
+boto3==1.35.86
+
+# PDF parsing
+PyPDF2==3.0.1
+
+# Linting (dev)
+ruff==0.8.4
+mypy==1.14.0
